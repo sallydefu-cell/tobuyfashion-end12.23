@@ -1,0 +1,25 @@
+# Cloudflare Pages — headers for tobuyfashion.com
+# https://developers.cloudflare.com/pages/configuration/headers/
+
+# Security + MIME for the whole site
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Serve the CMS config with an explicit YAML MIME type
+/admin/config.yml
+  Content-Type: text/yaml; charset=utf-8
+  Cache-Control: no-cache
+
+# Never cache the admin app shell or the product data
+/admin/*
+  Cache-Control: no-cache
+
+/products.json
+  Cache-Control: no-store
+
+# Long cache for static assets
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,151 @@
+# ==========================================================================
+# TobuyFashion — Decap CMS configuration (tobuyfashion.com/admin)
+# --------------------------------------------------------------------------
+# HOSTING: Cloudflare Pages. Backend: GitHub — works on any static host,
+# no Netlify-specific services required.
+#
+# SETUP (one-time):
+# 1. Push this site folder to a GitHub repository.
+# 2. Replace `repo` below with "your-username/your-repository" (main branch).
+# 3. GitHub → Settings → Developer settings → OAuth Apps → create an app with
+#    callback https://api.netlify.com/auth (Decap's host-agnostic auth gateway).
+# 4. Cloudflare Pages: connect the SAME GitHub repo (build command: none,
+#    output directory: /). Every CMS save commits to GitHub and Cloudflare
+#    Pages auto-deploys the update.
+#
+# CONTENT MODEL (all page copy lives in /content/*.json, edited here):
+#   Home    → content/home.json      (hero copy + hero image + section intros)
+#   Products→ content/products.json  (page title/intro) + products.json (36 items)
+#   Service → content/service.json
+#   About   → content/about.json
+#   Contact → content/contact.json   (page intro + company/address/WhatsApp/email)
+# The front-end reads these files at runtime; layout stays fixed in code.
+#
+# MEDIA / CLOUDFLARE R2 MIGRATION: uploads save to assets/uploads. To migrate
+# to R2 later, sync that folder to a bucket and point public_folder at your
+# R2 public domain — nothing is locked to a host-specific asset store.
+# ==========================================================================
+
+backend:
+  name: github
+  repo: sallydefu-cell/tobuyfashion-end12.23   # <-- replace with your GitHub repo
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: en
+
+collections:
+  # ------------------------- Products (36 slots) -------------------------
+  - name: "products"
+    label: "Products"
+    files:
+      - name: "product-list"
+        label: "Product List (36 items)"
+        file: "products.json"
+        description: "Upload a Product Image for each slot — it fills the gray placeholder on the site automatically. Product Name and Description are editable too."
+        fields:
+          - label: "Products"
+            name: "products"
+            widget: "list"
+            allow_add: false          # fixed at exactly 36 cards
+            label_singular: "Product"
+            summary: "{{fields.name}} — {{index}}"
+            fields:
+              - { label: "Product Name", name: "name", widget: "string", hint: "Category name: Bracelets, Necklaces, Rings, Hair Accessories or Others." }
+              - { label: "Description", name: "description", widget: "text", required: false, hint: "Optional short description, kept in the data for future use." }
+              - { label: "Product Image", name: "image", widget: "image", required: false, hint: "Square image recommended. Leave empty to keep the gray placeholder." }
+
+  # ------------------------- Home page copy -------------------------
+  - name: "home"
+    label: "Home Page"
+    files:
+      - name: "home-content"
+        label: "Home Content"
+        file: "content/home.json"
+        fields:
+          - { label: "Hero Eyebrow", name: "hero_eyebrow", widget: "string" }
+          - { label: "Hero Title", name: "hero_title", widget: "string" }
+          - { label: "Hero Accent Phrase (green line)", name: "hero_accent", widget: "string" }
+          - { label: "Hero Lead Paragraph", name: "hero_lead", widget: "text" }
+          - { label: "Hero Image (right side)", name: "hero_image", widget: "image", required: false, hint: "Upload the main product image — it fills the right-side container with no frame." }
+          - { label: "Hero Image Alt Text", name: "hero_image_alt", widget: "string", required: false }
+          - { label: "Why Section Eyebrow", name: "why_eyebrow", widget: "string" }
+          - { label: "Why Section Title", name: "why_title", widget: "string" }
+          - { label: "Why Paragraph 1", name: "why_p1", widget: "text" }
+          - { label: "Why Paragraph 2", name: "why_p2", widget: "text" }
+          - { label: "Sourcing Band Title", name: "sourcing_title", widget: "string" }
+          - { label: "Sourcing Band Text", name: "sourcing_text", widget: "text" }
+          - { label: "How It Works Title", name: "how_title", widget: "string" }
+          - { label: "How It Works Intro", name: "how_intro", widget: "text" }
+          - { label: "Terms Title", name: "terms_title", widget: "string" }
+          - { label: "Terms Intro", name: "terms_intro", widget: "text" }
+
+  # ------------------------- Products page copy -------------------------
+  - name: "products_page"
+    label: "Products Page"
+    files:
+      - name: "products-content"
+        label: "Products Page Content"
+        file: "content/products.json"
+        fields:
+          - { label: "Page Title", name: "page_title", widget: "string" }
+          - { label: "Page Intro", name: "page_intro", widget: "text" }
+
+  # ------------------------- Service page copy -------------------------
+  - name: "service"
+    label: "Service Page"
+    files:
+      - name: "service-content"
+        label: "Service Content"
+        file: "content/service.json"
+        fields:
+          - { label: "Page Title", name: "page_title", widget: "string" }
+          - { label: "Page Intro", name: "page_intro", widget: "text" }
+          - { label: "Wholesale Eyebrow", name: "wholesale_eyebrow", widget: "string" }
+          - { label: "Wholesale Title", name: "wholesale_title", widget: "string" }
+          - { label: "Wholesale Paragraph", name: "wholesale_p", widget: "text" }
+          - { label: "Sourcing Eyebrow", name: "sourcing_eyebrow", widget: "string" }
+          - { label: "Sourcing Title", name: "sourcing_title", widget: "string" }
+          - { label: "Sourcing Intro", name: "sourcing_intro", widget: "text" }
+          - { label: "FAQ Title", name: "faq_title", widget: "string" }
+          - { label: "FAQ Intro", name: "faq_intro", widget: "text" }
+
+  # ------------------------- About page copy -------------------------
+  - name: "about"
+    label: "About Page"
+    files:
+      - name: "about-content"
+        label: "About Content"
+        file: "content/about.json"
+        fields:
+          - { label: "Page Title", name: "page_title", widget: "string" }
+          - { label: "Page Intro", name: "page_intro", widget: "text" }
+          - { label: "Who We Are Eyebrow", name: "who_eyebrow", widget: "string" }
+          - { label: "Who We Are Title", name: "who_title", widget: "string" }
+          - { label: "Who We Are Paragraph 1", name: "who_p1", widget: "text" }
+          - { label: "Who We Are Paragraph 2", name: "who_p2", widget: "text" }
+          - { label: "Who We Serve Title", name: "serve_title", widget: "string" }
+          - { label: "Who We Serve Intro", name: "serve_intro", widget: "text" }
+          - { label: "How We Work Title", name: "approach_title", widget: "string" }
+          - { label: "How We Work Paragraph 1", name: "approach_p1", widget: "text" }
+          - { label: "How We Work Paragraph 2", name: "approach_p2", widget: "text" }
+
+  # ------------------------- Contact page copy + contact info -------------------------
+  - name: "contact"
+    label: "Contact Page"
+    files:
+      - name: "contact-content"
+        label: "Contact Content & Information"
+        file: "content/contact.json"
+        fields:
+          - { label: "Page Title", name: "page_title", widget: "string" }
+          - { label: "Page Intro", name: "page_intro", widget: "text" }
+          - { label: "Company Name", name: "contact_company", widget: "string", hint: "Shown as the heading of the Contact information card." }
+          - { label: "Address", name: "contact_address", widget: "text", required: false }
+          - { label: "Mobile", name: "contact_mobile", widget: "string", required: false }
+          - { label: "Email", name: "contact_email", widget: "string" }
+          - { label: "WhatsApp", name: "contact_whatsapp", widget: "string", required: false }
+          - { label: "Website", name: "contact_website", widget: "string", required: false }
+          - { label: "QR Code Image", name: "contact_qr", widget: "image", required: false, hint: "Upload the WhatsApp / WeChat QR code — it replaces the right-side placeholder box." }

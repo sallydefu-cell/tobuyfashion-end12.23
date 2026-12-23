@@ -1,0 +1,567 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Wholesale fashion accessories catalog",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Product",
+        "name": "Bracelets",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Bracelets",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Product",
+        "name": "Necklaces",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Necklaces",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Product",
+        "name": "Rings",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Rings",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "Product",
+        "name": "Hair Accessories",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Hair Accessories",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "item": {
+        "@type": "Product",
+        "name": "Others",
+        "brand": {
+          "@type": "Brand",
+          "name": "TobuyFashion"
+        },
+        "category": "Others",
+        "url": "https://tobuyfashion.com/products.html"
+      }
+    }
+  ]
+}

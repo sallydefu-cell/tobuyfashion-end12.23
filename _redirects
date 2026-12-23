@@ -1,0 +1,9 @@
+# Cloudflare Pages — redirects for tobuyfashion.com
+# https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Static CMS is a single-page app; any deep admin path serves its shell
+/admin/* /admin/index.html 200
+
+# Convenience short links
+/inquiry /contact.html 301
+/quote /contact.html 301
